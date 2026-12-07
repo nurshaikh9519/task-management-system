@@ -92,8 +92,8 @@ gradlew.bat test
 
 ## Detailed Documentation
 
-- Backend setup: `backend/README.md`
-- Frontend setup: `frontend/README.md`
+- Backend setup: `test-management-backend/README.md`
+- Frontend setup: `test-management-frontend/README.md`
 
 ## Developer
 
